@@ -65,7 +65,7 @@ Terrain3D is also able to determine the color value of a color map at any locati
 Coming soon!  
 
 ## Hole Info
-The information for every hole needs to be defined in a "Hole Info" block. The par, hole location, and tee box locations need to be defined for every hole. Hole and tee box locations will be defined as (x, z, alpha) coordinates that will be automatically placed at the correct y location. The alpha value defines the alignment of the tee boxes with a value of 0 aligned with hitting along the x-axis. An example is given below:
+The information for every hole needs to be defined in a "Hole Info" block. The par, hole location, and tee box locations need to be defined for every hole. Hole locations will be defined as (x, z) coordinates and tee box locations will be defined as (x, z, alpha) coordinates that will be automatically placed at the correct y location. The alpha value defines the alignment of the tee boxes with a value of 0 aligned with hitting along the x-axis. An example is given below:
 ```
 {
     "Hole Info": {
@@ -73,10 +73,10 @@ The information for every hole needs to be defined in a "Hole Info" block. The p
             "Par": 4,
             "Hole Location": [385, -10],
             "Tee Boxes": {
-                "Black": [0.0, 0.0],
-                "Blue": [10.0, 0.0],
-                "White": [25.0, 3.0],
-                "Red": [50.0, -5.5]
+                "Black": [0.0, 0.0, 20.0],
+                "Blue": [10.0, 0.0, 20.0],
+                "White": [25.0, 3.0, 20.0],
+                "Red": [50.0, -5.5, 20.0]
             }
         }
     }
