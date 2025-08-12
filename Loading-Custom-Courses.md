@@ -1,0 +1,5 @@
+Custom courses need to be located in a known folder. Each course should have its own folder and this folder should be named with the course name (this is the name that will be displayed in the sim). Each course folder needs to have a `metadata.json` file and a `*.pck` file with all of the course resources need by Godot.  
+  
+Once your course is placed in the folder structure defined above, you can launch the program and select "Courses" from the main menu. This will open the course selection menu. From here, you can type or paste the path to your high level courses folder (not the folder that holds your individual course files). Selecting the "Load Courses" button will parse your courses directory and display all of the available courses in the item box below.  
+  
+Now you can select your course, add and name your desired number of players, and select "Play Course" at the bottom of the screen.
